@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/analisis/__init__.py
+src/analisis/estadistica.py
+src/analisis/inventario.py
+src/analisis/limpieza.py
+src/analisis/pronostico.py
+src/analisis/ventas.py
+src/analisis.egg-info/PKG-INFO
+src/analisis.egg-info/SOURCES.txt
+src/analisis.egg-info/dependency_links.txt
+src/analisis.egg-info/top_level.txt
+tests/test_analisis.py

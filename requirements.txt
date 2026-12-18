@@ -1,0 +1,14 @@
+# Datos y calculo
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+# Graficas
+matplotlib>=3.8
+# Leer y escribir Excel (.xlsx) de los clientes
+openpyxl>=3.1
+# Ejecutar celdas "# %%" en la ventana interactiva de VS Code
+ipykernel>=6.29
+# Calidad del codigo
+pytest>=8.0
+ruff>=0.6
